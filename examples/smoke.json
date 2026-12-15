@@ -1,0 +1,9 @@
+{
+  "name": "evaluator smoke",
+  "repeats": 5,
+  "warmups": 1,
+  "variants": [
+    {"name": "reference", "argv": ["python3", "-c", "print(sum(range(10000)))"]},
+    {"name": "candidate", "argv": ["python3", "-c", "print(10000*9999//2)"]}
+  ]
+}
